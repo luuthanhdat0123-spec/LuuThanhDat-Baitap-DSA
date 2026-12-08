@@ -16,17 +16,15 @@ void inmang(int a[], int n){
 }
 
 void sort(int a[], int n){
-    int check = 0;
     for (int i = 0; i < n; i++){
         for (int j = i + 1; j < n; j++){
             if (a[i] == a[j]){
-                check = 1;
                 printf("Phan tu trung lap la: %d\n", a[i]);
-                break;
+                return;
             }
         }
     }
-    if (check == 0) printf ("Khong co phan tu nao trung lap\n");
+    printf ("Khong co phan tu nao trung lap\n");
 }
 
 int main(){

@@ -16,25 +16,17 @@ void nhapmang (int a[], int n){
 }
 
 void check_subarray_with_sum0 (int a[], int n){
-    int check = 0;
     for (int i = 0; i < n; i++){
         int sum = 0;
         for (int j = i; j < n; j++){
             sum += a[j];
             if (sum == 0){
-                check = 1;
-                printf ("Mang con co tong bang 0 la: ");
-                printf ("{ ");
-                for (int k = i; k <= j; k++){
-                    printf ("%d ", a[k]);
-                }
-                printf ("} \n");
-            }  
+                printf ("Co mang con co tong bang 0\n");
+                return;
+            }
         }
     }
-    if (check == 0){
-        printf ("Khong tim thay mang con co tong bang 0");
-    }
+    printf ("Khong tim thay mang con co tong bang 0");
 }
 
 int main(){

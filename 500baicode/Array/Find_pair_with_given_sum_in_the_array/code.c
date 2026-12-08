@@ -18,8 +18,8 @@ void inmang (int a[], int n){
 void find_pair_with_sum (int a[], int n, int sum){
     int check = 0;
     for (int i = 0; i < n; i++){
-        for (int j = 0; j < n; j++){
-            if (a[i] + a[j] == sum && i != j){
+        for (int j = i + 1; j < n; j++){
+            if (a[i] + a[j] == sum){
                 printf ("Cap so co tong bang %d la: (%d, %d)\n", sum, a[i], a[j]);
                 check = 1;
             }
